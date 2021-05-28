@@ -9,7 +9,7 @@ All of the following will be necessary to run the program:
   * Coronal, sagittal, or transverse section planes
 
 ![](https://user-images.githubusercontent.com/84092983/120025925-9a5e0600-bfae-11eb-8148-0d53945d2838.png)
-*example coronal section image
+*example coronal section image, with green labeled cells
 
 * Cell Count (ROI coordinate) files
   * .csv files generated from either hand or automatic cell counting of labeled cells
