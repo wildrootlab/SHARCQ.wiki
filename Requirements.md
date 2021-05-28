@@ -3,8 +3,9 @@
 * MATLAB Image Processing Toolbox
 * This repository (download all code and data, add all folders and subfolders to your MATLAB path)
 * The Allen Mouse Brain Atlas volume and annotations
-  * (http://data.cortexlab.net/allenCCF/) Download all files from this link and add them to SHARCC-master->Atlas->Allen folder
+  * (http://data.cortexlab.net/allenCCF/) Download all files from this link and add them to 'SHARCC-master'->'Atlas'->'Allen folder'
 * Histology images of mouse brain slices with labeled cells
+  * 'Images' Folder will contain 2 example sections for practice using GUI
   * Know the resolution (microns per pixel) of these images
   * TIFF format (either 1 compressed or 3 RGB channels)
   * Coronal, sagittal, or transverse section planes
@@ -14,6 +15,7 @@
 *example coronal section image
 
 * Cell Count (ROI coordinate) files
+  * 'ROI Coordinates' Folder will already contain 2 example cell count data files for practice using GUI
   * .csv files generated from either hand or automatic cell counting of labeled cells
   * Must contain X,Y data (coordinates or point ROI) for each counted cell 
   * In FIJI (ImageJ) this can be accomplished by the "Multi-point" tool and then the "Analyze" -> "measure"
