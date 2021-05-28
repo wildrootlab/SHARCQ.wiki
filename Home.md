@@ -7,7 +7,7 @@ These pages will outline the functionality and the method of using the SHARCC GU
 * [[3. Pre-Process Images]]
 * [[4. Register Sections to Atlas]]
 * [[5. Finish ROI processing]]
-* Analyze Section with Atlas
+* [[6. Analyze Section with Atlas]]
 * Plot Wire Frame Brain
 * Create Bar Plot
 
