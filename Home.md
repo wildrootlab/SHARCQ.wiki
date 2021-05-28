@@ -4,7 +4,7 @@ These pages will outline the functionality and the method of using the SHARCC GU
 
 * [[1. Requirements]]
 * [[2. Considerations before beginning]]
-* Pre-Process
+* [[3. Pre-Process Images]]
 * Register Sections to Atlas
 * Finish ROI processing
 * Analyze Section with Atlas
