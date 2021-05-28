@@ -19,6 +19,8 @@ All of the following will be necessary to run the program:
 ![](https://user-images.githubusercontent.com/84092983/120036617-a69d8f80-bfbd-11eb-910d-a47dfd0d10c3.png)
 *FIJI cell count performed on section image using "Multi-point" tool
 
+![](https://user-images.githubusercontent.com/84092983/120037026-33e0e400-bfbe-11eb-9a9e-34b25e94065d.png)
+*Analyze->measure tool to obtain X,Y data for all cells counted in .csv format
 
 * The Allen Mouse Brain Atlas volume and annotations
   * (http://data.cortexlab.net/allenCCF/)
