@@ -7,7 +7,7 @@ All of the following will be necessary to run the program:
   * Know the resolution (microns per pixel) of these images
   * TIFF format (either 1 compressed or 3 RGB channels)
   * Coronal, sagittal, or transverse section planes
-
+![](![image](https://user-images.githubusercontent.com/84092983/120025925-9a5e0600-bfae-11eb-8148-0d53945d2838.png))
 * Cell Count (ROI coordinate) files
   * .csv files generated from either hand or automatic cell counting of labeled cells
   * Must contain X,Y data (coordinates or point ROI) for each counted cell 
