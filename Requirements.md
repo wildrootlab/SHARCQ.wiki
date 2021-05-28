@@ -1,3 +1,16 @@
+# Requirements
 All of the following will be necessary to run the program:
 * MATLAB (R2020 or more recent version is recommended)
-* 
+* MATLAB Image Processing Toolbox
+* This repository (download all code and data, add all folders and subfolders to your MATLAB path)
+* Histology images of mouse brain slices
+  * Know the resolution (microns per pixel) of these images
+  * TIFF format (either 1 compressed or 3 RGB channels)
+  * Coronal, sagittal, or transverse section planes
+
+* Cell Count (ROI coordinate) files
+  * .csv files generated from either hand or automatic cell counting of labeled cells
+  * Must contain X,Y data (coordinates or point ROI) for each counted cell 
+  * In FIJI (ImageJ) this can be accomplished by the "measure" tool
+* The Allen Mouse Brain Atlas volume and annotations
+  * (http://data.cortexlab.net/allenCCF/)
