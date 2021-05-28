@@ -3,7 +3,7 @@
 * MATLAB Image Processing Toolbox
 * This repository (download all code and data, add all folders and subfolders to your MATLAB path)
 * The Allen Mouse Brain Atlas volume and annotations
-  * (http://data.cortexlab.net/allenCCF/) Download all files from this link and add them to 'SHARCC-master'->'Atlas'->'Allen folder'
+  * (http://data.cortexlab.net/allenCCF/) Download all files from this link and add them to 'SHARCC-master'->'Atlas'->'Allen' folder
 * Histology images of mouse brain slices with labeled cells
   * 'Images' Folder will contain 2 example sections for practice using GUI
   * Know the resolution (microns per pixel) of these images
