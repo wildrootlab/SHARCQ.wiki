@@ -2,7 +2,7 @@ Welcome to the SHARCC wiki!
 
 These pages will outline the functionality and the method of using the SHARCC GUI to register histological images and cell count locations to either the Allen CCF or Franklin-Paxinos mouse brain atlases. 
 
-* Requirements
+* [[Requirements]]
 * Considerations before beginning
 * Pre-Process
 * Register Sections to Atlas
