@@ -27,3 +27,5 @@ All of the following will be necessary to run the program:
 
 *Analyze->measure tool to obtain X,Y data for all cells counted in .csv format
 
+**This program was tested with cell counts performed by hand but could accommodate automatic cell count functionality that is able to return the X,Y position on the image of each of the cells**
+
