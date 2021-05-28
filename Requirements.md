@@ -9,11 +9,14 @@ All of the following will be necessary to run the program:
   * Coronal, sagittal, or transverse section planes
 
 ![](https://user-images.githubusercontent.com/84092983/120025925-9a5e0600-bfae-11eb-8148-0d53945d2838.png)
-*example coronal section image, with green labeled cells
+*example coronal section image
 
 * Cell Count (ROI coordinate) files
   * .csv files generated from either hand or automatic cell counting of labeled cells
   * Must contain X,Y data (coordinates or point ROI) for each counted cell 
   * In FIJI (ImageJ) this can be accomplished by the "measure" tool
+
+!{}(https://user-images.githubusercontent.com/84092983/120036617-a69d8f80-bfbd-11eb-910d-a47dfd0d10c3.png)
+
 * The Allen Mouse Brain Atlas volume and annotations
   * (http://data.cortexlab.net/allenCCF/)
