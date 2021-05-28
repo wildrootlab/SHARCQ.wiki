@@ -1,3 +1,13 @@
-Welcome to the sharcc wiki!
+Welcome to the SHARCC wiki!
 
-These pages will outline the functionality and the method of using the SHARCC program to register histological images and cell count locations to either the Allen CCF or Franklin-Paxinos mouse brain atlases. 
+These pages will outline the functionality and the method of using the SHARCC GUI to register histological images and cell count locations to either the Allen CCF or Franklin-Paxinos mouse brain atlases. 
+
+1. Requirements
+2. Considerations before beginning
+3. Pre-Process
+4. Register Sections to Atlas
+5. Finish ROI processing
+6. Analyze Section with Atlas
+7. Plot Wire Frame Brain
+8. Create Bar Plot
+
