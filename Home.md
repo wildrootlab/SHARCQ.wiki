@@ -10,4 +10,5 @@ These pages will outline the functionality and the method of using the SHARCC GU
 * [[6. Analyze Section with Atlas]]
 * [[7. Plot Wire Frame Brain]]
 * [[8. Get Region Data for All Analyzed Sections]]
+* [[9. Toubleshooting]]
 
